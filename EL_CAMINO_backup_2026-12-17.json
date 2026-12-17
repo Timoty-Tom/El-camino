@@ -1,0 +1,2254 @@
+{
+  "app": "el-camino",
+  "v": 1,
+  "player": {
+    "name": "Iker"
+  },
+  "season": {
+    "start": "2026-12-17",
+    "months": 5
+  },
+  "habits": [
+    {
+      "id": "ekys1w7bukm",
+      "name": "Respetar mis horarios",
+      "attr": "dis",
+      "xp": 15,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "accl8xpbukm",
+      "name": "Hacer la cama",
+      "attr": "dis",
+      "xp": 5,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "hlv1gylbukm",
+      "name": "Mantener ordenado mi espacio",
+      "attr": "dis",
+      "xp": 10,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "kmslf5pbukm",
+      "name": "Evitar perder tiempo haciendo scroll",
+      "attr": "dis",
+      "xp": 15,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "iwtfrt6bukm",
+      "name": "Preparar el día siguiente",
+      "attr": "dis",
+      "xp": 10,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "qvhxr2ebukm",
+      "name": "Estudiar dos horas",
+      "attr": "int",
+      "xp": 30,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "8ber3pqbukm",
+      "name": "Hacer las tareas del colegio",
+      "attr": "int",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "w8y1km6bukm",
+      "name": "Repasar contenidos",
+      "attr": "int",
+      "xp": 15,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "efbwbofbukm",
+      "name": "Aprender algo nuevo",
+      "attr": "int",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "gvwhbswbukm",
+      "name": "Trabajar en mi negocio",
+      "attr": "neg",
+      "xp": 30,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "zgm8rqabukm",
+      "name": "Investigar oportunidades",
+      "attr": "neg",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "tegbhrxbukm",
+      "name": "Aprender sobre marketing o ventas",
+      "attr": "neg",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "c8mf8w4bukm",
+      "name": "Avanzar en mis videojuegos",
+      "attr": "dev",
+      "xp": 25,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "wirn2x5bukm",
+      "name": "Programar",
+      "attr": "dev",
+      "xp": 25,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "xarb4b8bukm",
+      "name": "Mejorar algún proyecto",
+      "attr": "dev",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "ge7hu0nbukm",
+      "name": "Hacer ejercicio",
+      "attr": "sal",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "7jka073bukm",
+      "name": "Beber suficiente agua",
+      "attr": "sal",
+      "xp": 10,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "4zxij12bukm",
+      "name": "Dormir entre 8 y 10 horas",
+      "attr": "sal",
+      "xp": 15,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "6rdia64bukm",
+      "name": "Crear contenido",
+      "attr": "cre",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "ttuexp1bukm",
+      "name": "Practicar diseño",
+      "attr": "cre",
+      "xp": 20,
+      "since": "2026-12-17"
+    },
+    {
+      "id": "b6du17jbukm",
+      "name": "Desarrollar nuevas ideas",
+      "attr": "cre",
+      "xp": 15,
+      "since": "2026-12-17"
+    }
+  ],
+  "checks": {},
+  "ledger": [],
+  "skills": [
+    {
+      "id": "int-aprender",
+      "name": "Aprender a aprender",
+      "attr": "int",
+      "icon": "🧠",
+      "desc": "La habilidad madre: entender cómo funcionan tu memoria y tu atención para estudiar menos tiempo y recordar más.",
+      "objective": "Dominar un método propio para aprender cualquier tema nuevo de forma rápida y duradera.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "we0739fbukm",
+          "text": "Cómo funcionan la memoria a corto y a largo plazo",
+          "done": false
+        },
+        {
+          "id": "qoznwzgbukm",
+          "text": "Repetición espaciada",
+          "done": false
+        },
+        {
+          "id": "bcy2zslbukm",
+          "text": "Recuerdo activo (active recall)",
+          "done": false
+        },
+        {
+          "id": "no67qp6bukm",
+          "text": "Método Feynman: explicar con palabras simples",
+          "done": false
+        },
+        {
+          "id": "guklzo9bukm",
+          "text": "Aprendizaje por proyectos",
+          "done": false
+        },
+        {
+          "id": "bzdbh3hbukm",
+          "text": "Errores comunes al estudiar (releer, subrayar)",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "le8was2bukm",
+          "text": "Elegir un tema y aplicar el método Feynman por escrito",
+          "done": false
+        },
+        {
+          "id": "fdlniiwbukm",
+          "text": "Crear 20 tarjetas de repaso de lo estudiado",
+          "done": false
+        },
+        {
+          "id": "tbw103sbukm",
+          "text": "Hacer un repaso espaciado a los 1, 3 y 7 días",
+          "done": false
+        },
+        {
+          "id": "vqw1ff3bukm",
+          "text": "Escribir mi propio método de estudio en una página",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "int-tecnicas",
+      "name": "Técnicas de estudio",
+      "attr": "int",
+      "icon": "📚",
+      "desc": "Herramientas concretas para organizar sesiones de estudio eficaces.",
+      "objective": "Tener un sistema de estudio que pueda aplicar a cualquier asignatura.",
+      "reqLevel": 2,
+      "prereqs": [
+        "int-aprender"
+      ],
+      "topics": [
+        {
+          "id": "wmngdvgbukm",
+          "text": "Pomodoro y bloques de foco",
+          "done": false
+        },
+        {
+          "id": "lug9cqabukm",
+          "text": "Mapas mentales y esquemas",
+          "done": false
+        },
+        {
+          "id": "jrkjb5ibukm",
+          "text": "Resúmenes activos",
+          "done": false
+        },
+        {
+          "id": "2emt79hbukm",
+          "text": "Método de apuntes Cornell",
+          "done": false
+        },
+        {
+          "id": "gksfgoobukm",
+          "text": "Planificación semanal de estudio",
+          "done": false
+        },
+        {
+          "id": "ls18b2zbukm",
+          "text": "Cómo preparar exámenes",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "aqpea5abukm",
+          "text": "Hacer 4 sesiones Pomodoro completas",
+          "done": false
+        },
+        {
+          "id": "997md8ubukm",
+          "text": "Crear un mapa mental de una asignatura",
+          "done": false
+        },
+        {
+          "id": "bokz9wzbukm",
+          "text": "Preparar un plan de repaso para el próximo examen",
+          "done": false
+        },
+        {
+          "id": "iprojocbukm",
+          "text": "Probar el método Cornell en una clase",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "int-ia",
+      "name": "Uso de inteligencia artificial",
+      "attr": "int",
+      "icon": "🤖",
+      "desc": "Aprender a usar la IA como tutor y herramienta de trabajo, sin depender ciegamente de ella.",
+      "objective": "Usar la IA para aprender más rápido, verificar sus respuestas y automatizar tareas.",
+      "reqLevel": 2,
+      "prereqs": [
+        "int-aprender"
+      ],
+      "topics": [
+        {
+          "id": "pqr0e68bukm",
+          "text": "Qué es un modelo de lenguaje y cuáles son sus límites",
+          "done": false
+        },
+        {
+          "id": "qdvulwubukm",
+          "text": "Cómo escribir buenos prompts",
+          "done": false
+        },
+        {
+          "id": "suio19ibukm",
+          "text": "Usar IA para estudiar sin copiar",
+          "done": false
+        },
+        {
+          "id": "rmlb13obukm",
+          "text": "Verificar respuestas y detectar errores",
+          "done": false
+        },
+        {
+          "id": "vupsesmbukm",
+          "text": "Herramientas de IA para programar, diseñar y automatizar",
+          "done": false
+        },
+        {
+          "id": "2qnep2rbukm",
+          "text": "Privacidad y ética al usar IA",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "cpqrjatbukm",
+          "text": "Escribir 5 prompts y mejorar cada uno",
+          "done": false
+        },
+        {
+          "id": "rbfk2mvbukm",
+          "text": "Pedir a la IA que me explique un tema difícil y comprobarlo con otra fuente",
+          "done": false
+        },
+        {
+          "id": "86wkerhbukm",
+          "text": "Crear una rutina de prompts para mis estudios",
+          "done": false
+        },
+        {
+          "id": "5mh929tbukm",
+          "text": "Automatizar con IA una tarea repetitiva",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "int-invest",
+      "name": "Investigación y aprendizaje autónomo",
+      "attr": "int",
+      "icon": "🔭",
+      "desc": "Aprender por cuenta propia: encontrar, evaluar y organizar información.",
+      "objective": "Poder dominar un tema desconocido sin depender de un profesor.",
+      "reqLevel": 4,
+      "prereqs": [
+        "int-tecnicas",
+        "int-ia"
+      ],
+      "topics": [
+        {
+          "id": "usvfm6vbukm",
+          "text": "Cómo buscar bien en Internet",
+          "done": false
+        },
+        {
+          "id": "0qkmslwbukm",
+          "text": "Evaluar fuentes fiables",
+          "done": false
+        },
+        {
+          "id": "dshsc14bukm",
+          "text": "Leer documentación técnica",
+          "done": false
+        },
+        {
+          "id": "t0g8a4xbukm",
+          "text": "Tomar notas y organizar el conocimiento",
+          "done": false
+        },
+        {
+          "id": "fk5zg82bukm",
+          "text": "Aprender de forma autodidacta con un plan",
+          "done": false
+        },
+        {
+          "id": "hhpok4hbukm",
+          "text": "Preguntar bien en foros y comunidades",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "v0oudsgbukm",
+          "text": "Investigar un tema desconocido y escribir un informe de una página",
+          "done": false
+        },
+        {
+          "id": "xhtbdr5bukm",
+          "text": "Montar mi sistema de notas",
+          "done": false
+        },
+        {
+          "id": "j5u6ttdbukm",
+          "text": "Completar un mini-curso por mi cuenta",
+          "done": false
+        },
+        {
+          "id": "k1gw0xibukm",
+          "text": "Resolver un problema real usando solo documentación",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-fund",
+      "name": "Fundamentos del emprendimiento",
+      "attr": "neg",
+      "icon": "💼",
+      "desc": "Las bases para convertir una idea en un negocio real.",
+      "objective": "Entender cómo se crea, valida y sostiene un negocio.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "mqd7kvhbukm",
+          "text": "Qué es un modelo de negocio",
+          "done": false
+        },
+        {
+          "id": "5l3bcldbukm",
+          "text": "Problema, cliente y propuesta de valor",
+          "done": false
+        },
+        {
+          "id": "9sf17tgbukm",
+          "text": "Ingresos, costes y beneficio",
+          "done": false
+        },
+        {
+          "id": "5lylfvcbukn",
+          "text": "MVP: producto mínimo viable",
+          "done": false
+        },
+        {
+          "id": "az9muuqbukn",
+          "text": "Validar ideas antes de construir",
+          "done": false
+        },
+        {
+          "id": "sbdoyqybukn",
+          "text": "Aspectos legales básicos (hablar con un adulto)",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "wacmugybukn",
+          "text": "Escribir 10 ideas de negocio",
+          "done": false
+        },
+        {
+          "id": "ecbtuf1bukn",
+          "text": "Elegir una y definirla en un lienzo de modelo de negocio",
+          "done": false
+        },
+        {
+          "id": "9u49pnybukn",
+          "text": "Hablar con 3 posibles clientes",
+          "done": false
+        },
+        {
+          "id": "foljlr6bukn",
+          "text": "Calcular costes e ingresos estimados",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-mkt",
+      "name": "Marketing digital",
+      "attr": "neg",
+      "icon": "📣",
+      "desc": "Cómo hacer que la gente conozca y quiera lo que creas.",
+      "objective": "Atraer a mi cliente ideal con contenido y mensajes que funcionen.",
+      "reqLevel": 2,
+      "prereqs": [
+        "neg-fund"
+      ],
+      "topics": [
+        {
+          "id": "lkdj3r7bukn",
+          "text": "Audiencia y nicho",
+          "done": false
+        },
+        {
+          "id": "8ih6s0rbukn",
+          "text": "Redes sociales y contenido",
+          "done": false
+        },
+        {
+          "id": "wjbnq32bukn",
+          "text": "SEO básico",
+          "done": false
+        },
+        {
+          "id": "op5w3hxbukn",
+          "text": "Embudos de venta",
+          "done": false
+        },
+        {
+          "id": "p2tzaimbukn",
+          "text": "Copywriting",
+          "done": false
+        },
+        {
+          "id": "wz7ofxgbukn",
+          "text": "Métricas: alcance, clics y conversión",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "73nfwdjbukn",
+          "text": "Definir a mi cliente ideal",
+          "done": false
+        },
+        {
+          "id": "g7ytxn8bukn",
+          "text": "Crear una cuenta de marca y publicar 5 piezas",
+          "done": false
+        },
+        {
+          "id": "5ikp6uebukn",
+          "text": "Escribir un texto de venta",
+          "done": false
+        },
+        {
+          "id": "cm155hbbukn",
+          "text": "Medir los resultados de una publicación",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-prod",
+      "name": "Creación de productos digitales",
+      "attr": "neg",
+      "icon": "📦",
+      "desc": "Crear algo que se pueda vender una y otra vez sin coste de fabricación.",
+      "objective": "Lanzar un producto digital propio.",
+      "reqLevel": 3,
+      "prereqs": [
+        "neg-fund"
+      ],
+      "topics": [
+        {
+          "id": "b2bq5wtbukn",
+          "text": "Tipos de productos digitales (plantillas, juegos, guías, assets)",
+          "done": false
+        },
+        {
+          "id": "atr94k7bukn",
+          "text": "Plataformas de venta",
+          "done": false
+        },
+        {
+          "id": "40twxfybukn",
+          "text": "Diseño de un producto mínimo",
+          "done": false
+        },
+        {
+          "id": "qjxuvrsbukn",
+          "text": "Cómo poner precio",
+          "done": false
+        },
+        {
+          "id": "i89r0wmbukn",
+          "text": "Entrega y soporte",
+          "done": false
+        },
+        {
+          "id": "zvj8avobukn",
+          "text": "Derechos y licencias",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "o17sgm2bukn",
+          "text": "Listar 5 productos digitales que podría crear",
+          "done": false
+        },
+        {
+          "id": "utu5a3bbukn",
+          "text": "Construir un prototipo de uno",
+          "done": false
+        },
+        {
+          "id": "frx1q28bukn",
+          "text": "Ponerle precio y justificarlo",
+          "done": false
+        },
+        {
+          "id": "l4munmybukn",
+          "text": "Publicarlo en alguna plataforma",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-ventas",
+      "name": "Primeras ventas",
+      "attr": "neg",
+      "icon": "🪙",
+      "desc": "El momento de la verdad: que alguien pague por lo que creaste.",
+      "objective": "Conseguir mis primeros clientes de pago.",
+      "reqLevel": 3,
+      "prereqs": [
+        "neg-mkt"
+      ],
+      "topics": [
+        {
+          "id": "2e1q9sobukn",
+          "text": "Cómo ofrecer sin ser pesado",
+          "done": false
+        },
+        {
+          "id": "9qzddunbukn",
+          "text": "Manejo de objeciones",
+          "done": false
+        },
+        {
+          "id": "ohv19gtbukn",
+          "text": "Canales: conocidos, comunidades y redes",
+          "done": false
+        },
+        {
+          "id": "6t6dduubukn",
+          "text": "Precios de lanzamiento",
+          "done": false
+        },
+        {
+          "id": "wp3510ibukn",
+          "text": "Seguimiento a clientes",
+          "done": false
+        },
+        {
+          "id": "pj6pmb4bukn",
+          "text": "Conseguir testimonios",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "j2zu48qbukn",
+          "text": "Hacer 10 ofertas directas",
+          "done": false
+        },
+        {
+          "id": "sfkmcvubukn",
+          "text": "Registrar cada respuesta en una tabla",
+          "done": false
+        },
+        {
+          "id": "7d6dsuxbukn",
+          "text": "Conseguir la primera venta",
+          "done": false
+        },
+        {
+          "id": "b4sisi7bukn",
+          "text": "Pedir un testimonio al cliente",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-auto",
+      "name": "Automatización de tareas",
+      "attr": "neg",
+      "icon": "⚙️",
+      "desc": "Hacer que las máquinas hagan lo repetitivo para ganar tiempo.",
+      "objective": "Automatizar al menos tres procesos de mi negocio o de mis estudios.",
+      "reqLevel": 4,
+      "prereqs": [
+        "neg-prod",
+        "int-ia"
+      ],
+      "topics": [
+        {
+          "id": "ayqtusrbukn",
+          "text": "Qué tareas conviene automatizar",
+          "done": false
+        },
+        {
+          "id": "ye6rf37bukn",
+          "text": "Hojas de cálculo y fórmulas",
+          "done": false
+        },
+        {
+          "id": "tx1yl7wbukn",
+          "text": "Herramientas no-code (Zapier, Make, n8n)",
+          "done": false
+        },
+        {
+          "id": "qze08g0bukn",
+          "text": "Scripts sencillos",
+          "done": false
+        },
+        {
+          "id": "9ypyp07bukn",
+          "text": "Respuestas automáticas y chatbots",
+          "done": false
+        },
+        {
+          "id": "c1quv6pbukn",
+          "text": "Riesgos y control de errores",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "tjf7ruvbukn",
+          "text": "Listar mis tareas repetitivas de una semana",
+          "done": false
+        },
+        {
+          "id": "qxag39zbukn",
+          "text": "Automatizar una con una hoja de cálculo o script",
+          "done": false
+        },
+        {
+          "id": "qa8cyt9bukn",
+          "text": "Conectar dos herramientas con no-code",
+          "done": false
+        },
+        {
+          "id": "8uu1iqkbukn",
+          "text": "Medir cuánto tiempo ahorro",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "neg-ingresos",
+      "name": "Generación de ingresos",
+      "attr": "neg",
+      "icon": "💰",
+      "desc": "Pasar de ventas sueltas a ingresos repetibles y crecientes.",
+      "objective": "Construir una fuente de ingresos constante.",
+      "reqLevel": 5,
+      "prereqs": [
+        "neg-ventas",
+        "neg-prod"
+      ],
+      "topics": [
+        {
+          "id": "uq031kabukn",
+          "text": "Ingresos activos y pasivos",
+          "done": false
+        },
+        {
+          "id": "0my47qebukn",
+          "text": "Escalar un producto",
+          "done": false
+        },
+        {
+          "id": "9bsicambukn",
+          "text": "Reinversión",
+          "done": false
+        },
+        {
+          "id": "vpg7yb7bukn",
+          "text": "Contabilidad básica",
+          "done": false
+        },
+        {
+          "id": "46zjsd6bukn",
+          "text": "Diversificar fuentes",
+          "done": false
+        },
+        {
+          "id": "x8vdasnbukn",
+          "text": "Métricas de negocio: ingresos, margen y retención",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "hyoyy39bukn",
+          "text": "Crear un registro de ingresos y gastos",
+          "done": false
+        },
+        {
+          "id": "ktkvlvebukn",
+          "text": "Definir una meta mensual de ingresos",
+          "done": false
+        },
+        {
+          "id": "sskiooobukn",
+          "text": "Repetir lo que funcionó hasta lograr 10 ventas",
+          "done": false
+        },
+        {
+          "id": "3cra6m4bukn",
+          "text": "Diseñar una fuente de ingresos recurrente",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-prog",
+      "name": "Programación",
+      "attr": "dev",
+      "icon": "💻",
+      "desc": "La base de todo lo técnico: pensar en lógica y escribir código.",
+      "objective": "Poder resolver problemas escribiendo programas.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "s7b5s0ebukn",
+          "text": "Variables, tipos y operadores",
+          "done": false
+        },
+        {
+          "id": "149qb65bukn",
+          "text": "Condicionales y bucles",
+          "done": false
+        },
+        {
+          "id": "tyje32abukn",
+          "text": "Funciones",
+          "done": false
+        },
+        {
+          "id": "14e4ryzbukn",
+          "text": "Listas y diccionarios",
+          "done": false
+        },
+        {
+          "id": "hl654x0bukn",
+          "text": "Depurar errores",
+          "done": false
+        },
+        {
+          "id": "tgnqokcbukn",
+          "text": "Control de versiones con Git",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "eat6h31bukn",
+          "text": "Elegir un lenguaje (Python, JavaScript, Lua o C#)",
+          "done": false
+        },
+        {
+          "id": "vv5x7l5bukn",
+          "text": "Resolver 10 ejercicios básicos",
+          "done": false
+        },
+        {
+          "id": "78but2sbukn",
+          "text": "Hacer un programa pequeño que funcione",
+          "done": false
+        },
+        {
+          "id": "gv18rxubukn",
+          "text": "Subir un proyecto a GitHub",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "vrsuubebukn",
+          "title": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org"
+        },
+        {
+          "id": "ozqv22wbukn",
+          "title": "MDN Web Docs (JavaScript)",
+          "url": "https://developer.mozilla.org/es/docs/Web/JavaScript"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-web",
+      "name": "Desarrollo web",
+      "attr": "dev",
+      "icon": "🌐",
+      "desc": "Crear páginas y aplicaciones que funcionan en cualquier navegador.",
+      "objective": "Publicar una web propia, responsive e interactiva.",
+      "reqLevel": 2,
+      "prereqs": [
+        "dev-prog"
+      ],
+      "topics": [
+        {
+          "id": "dlq0msbbukn",
+          "text": "Estructura con HTML",
+          "done": false
+        },
+        {
+          "id": "1siu3j3bukn",
+          "text": "Estilos con CSS",
+          "done": false
+        },
+        {
+          "id": "owdz1q8bukn",
+          "text": "JavaScript y el DOM",
+          "done": false
+        },
+        {
+          "id": "k0zru0ybukn",
+          "text": "Diseño responsive",
+          "done": false
+        },
+        {
+          "id": "r3advbybukn",
+          "text": "Publicar una web (GitHub Pages, Netlify)",
+          "done": false
+        },
+        {
+          "id": "i8p75pnbukn",
+          "text": "Accesibilidad básica",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "f8exfvlbukn",
+          "text": "Crear una página personal",
+          "done": false
+        },
+        {
+          "id": "pirjm0cbukn",
+          "text": "Hacerla responsive",
+          "done": false
+        },
+        {
+          "id": "34jn3mbbukn",
+          "text": "Añadir interacción con JavaScript",
+          "done": false
+        },
+        {
+          "id": "ikquryibukn",
+          "text": "Publicarla online",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "im05xalbukn",
+          "title": "MDN Web Docs",
+          "url": "https://developer.mozilla.org/es/"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-rbxstudio",
+      "name": "Roblox Studio",
+      "attr": "dev",
+      "icon": "🧱",
+      "desc": "El editor con el que se crean los juegos de Roblox.",
+      "objective": "Moverme con soltura en Roblox Studio y programar con Luau.",
+      "reqLevel": 2,
+      "prereqs": [
+        "dev-prog"
+      ],
+      "topics": [
+        {
+          "id": "rtjrydxbukn",
+          "text": "Interfaz de Roblox Studio",
+          "done": false
+        },
+        {
+          "id": "fte9p70bukn",
+          "text": "Parts, modelos y el Explorer",
+          "done": false
+        },
+        {
+          "id": "h6le2e9bukn",
+          "text": "Luau: scripting básico",
+          "done": false
+        },
+        {
+          "id": "0qtfxtnbukn",
+          "text": "Servidor y cliente",
+          "done": false
+        },
+        {
+          "id": "sj3iskbbukn",
+          "text": "Eventos y RemoteEvents",
+          "done": false
+        },
+        {
+          "id": "y9l46gkbukn",
+          "text": "Guardado de datos (DataStore)",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "numeq0zbukn",
+          "text": "Instalar Roblox Studio y explorar la interfaz",
+          "done": false
+        },
+        {
+          "id": "ijr1dzlbukn",
+          "text": "Crear un obstáculo (obby) de 5 etapas",
+          "done": false
+        },
+        {
+          "id": "3olv4k1bukn",
+          "text": "Programar un script que haga algo al tocar una pieza",
+          "done": false
+        },
+        {
+          "id": "616inj0bukn",
+          "text": "Guardar la puntuación de un jugador",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "inw2uofbukn",
+          "title": "Documentación oficial de Roblox",
+          "url": "https://create.roblox.com/docs"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-unity",
+      "name": "Desarrollo con Unity",
+      "attr": "dev",
+      "icon": "🎮",
+      "desc": "Un motor profesional para crear juegos 2D y 3D.",
+      "objective": "Crear y compilar un prototipo jugable en Unity.",
+      "reqLevel": 3,
+      "prereqs": [
+        "dev-prog"
+      ],
+      "topics": [
+        {
+          "id": "bivvurpbukn",
+          "text": "Interfaz de Unity",
+          "done": false
+        },
+        {
+          "id": "koloyvfbukn",
+          "text": "GameObjects y componentes",
+          "done": false
+        },
+        {
+          "id": "eju29bxbukn",
+          "text": "Scripts en C#",
+          "done": false
+        },
+        {
+          "id": "n5pdj0ubukn",
+          "text": "Física y colisiones",
+          "done": false
+        },
+        {
+          "id": "foylqzbbukn",
+          "text": "UI y menús",
+          "done": false
+        },
+        {
+          "id": "el0lz96bukn",
+          "text": "Compilar (build) el juego",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "dt71mwxbukn",
+          "text": "Instalar Unity Hub y un editor",
+          "done": false
+        },
+        {
+          "id": "hq664mobukn",
+          "text": "Completar un tutorial oficial",
+          "done": false
+        },
+        {
+          "id": "s6jtcvbbukn",
+          "text": "Hacer un prototipo 2D jugable",
+          "done": false
+        },
+        {
+          "id": "91f6qdgbukn",
+          "text": "Crear un build ejecutable",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "62ruvqxbukn",
+          "title": "Unity Learn",
+          "url": "https://learn.unity.com"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-rbxpublish",
+      "name": "Publicar juegos en Roblox",
+      "attr": "dev",
+      "icon": "🚀",
+      "desc": "Cada habilidad funciona como un pequeño curso: desde crear una experiencia hasta publicarla y monetizarla.",
+      "objective": "Aprender a desarrollar, publicar y monetizar videojuegos en Roblox.",
+      "reqLevel": 3,
+      "prereqs": [
+        "dev-rbxstudio"
+      ],
+      "topics": [
+        {
+          "id": "ou1en53bukn",
+          "text": "Cómo funciona Roblox Studio",
+          "done": false
+        },
+        {
+          "id": "1uluh11bukn",
+          "text": "Cómo crear una experiencia",
+          "done": false
+        },
+        {
+          "id": "copv9pcbukn",
+          "text": "Cómo publicar un juego",
+          "done": false
+        },
+        {
+          "id": "v6p5zcbbukn",
+          "text": "Cómo funcionan los Robux",
+          "done": false
+        },
+        {
+          "id": "wffd645bukn",
+          "text": "Cómo funcionan los pases de juego",
+          "done": false
+        },
+        {
+          "id": "jdig6ghbukn",
+          "text": "Cómo conseguir visitas y jugadores",
+          "done": false
+        },
+        {
+          "id": "5fi3chqbukn",
+          "text": "Cómo funciona la monetización",
+          "done": false
+        },
+        {
+          "id": "nfexinxbukn",
+          "text": "Cómo promocionar un juego",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "vkduix5bukn",
+          "text": "Instalar Roblox Studio",
+          "done": false
+        },
+        {
+          "id": "lltnfdobukn",
+          "text": "Crear una experiencia sencilla",
+          "done": false
+        },
+        {
+          "id": "fhjjje6bukn",
+          "text": "Publicar una primera versión",
+          "done": false
+        },
+        {
+          "id": "dquvs5ybukn",
+          "text": "Investigar cómo funcionan los pases",
+          "done": false
+        },
+        {
+          "id": "0iaewczbukn",
+          "text": "Crear un pequeño plan de monetización",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "avvals4bukn",
+          "title": "Documentación oficial de Roblox",
+          "url": "https://create.roblox.com/docs"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dev-publish",
+      "name": "Publicación de videojuegos",
+      "attr": "dev",
+      "icon": "🏆",
+      "desc": "Llevar un juego terminado a manos de jugadores reales.",
+      "objective": "Publicar un juego en una plataforma y recoger feedback.",
+      "reqLevel": 4,
+      "prereqs": [
+        "dev-unity"
+      ],
+      "topics": [
+        {
+          "id": "1tlg0vmbukn",
+          "text": "Plataformas (Steam, itch.io, Google Play, Roblox)",
+          "done": false
+        },
+        {
+          "id": "qn891psbukn",
+          "text": "Requisitos de publicación",
+          "done": false
+        },
+        {
+          "id": "gej8ktbbukn",
+          "text": "Página de tienda y capturas",
+          "done": false
+        },
+        {
+          "id": "ahffhrpbukn",
+          "text": "Cuentas de desarrollador y privacidad",
+          "done": false
+        },
+        {
+          "id": "jiza46cbukn",
+          "text": "Marketing y comunidad",
+          "done": false
+        },
+        {
+          "id": "88tkmj1bukn",
+          "text": "Actualizaciones y feedback",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "ftwukizbukn",
+          "text": "Publicar un juego en itch.io",
+          "done": false
+        },
+        {
+          "id": "g43w3thbukn",
+          "text": "Preparar la página con capturas y descripción",
+          "done": false
+        },
+        {
+          "id": "blzv95wbukn",
+          "text": "Recoger feedback de 5 jugadores",
+          "done": false
+        },
+        {
+          "id": "nzqyn2mbukn",
+          "text": "Planificar una actualización",
+          "done": false
+        }
+      ],
+      "resources": [
+        {
+          "id": "zytl0zmbukn",
+          "title": "itch.io para creadores",
+          "url": "https://itch.io/developers"
+        }
+      ],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "sal-entreno",
+      "name": "Entrenamiento físico",
+      "attr": "sal",
+      "icon": "🏋️",
+      "desc": "Un cuerpo fuerte sostiene todo lo demás.",
+      "objective": "Tener una rutina de entrenamiento segura y progresiva.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "yz5jq42bukn",
+          "text": "Grupos musculares y ejercicios básicos",
+          "done": false
+        },
+        {
+          "id": "815357jbukn",
+          "text": "Calentamiento y técnica",
+          "done": false
+        },
+        {
+          "id": "ty5s2xnbukn",
+          "text": "Progresión de cargas",
+          "done": false
+        },
+        {
+          "id": "45x76ugbukn",
+          "text": "Cardio y movilidad",
+          "done": false
+        },
+        {
+          "id": "sq6j5ctbukn",
+          "text": "Planificar la semana",
+          "done": false
+        },
+        {
+          "id": "j3b91ckbukn",
+          "text": "Prevención de lesiones",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "igoo9qtbukn",
+          "text": "Diseñar una rutina semanal",
+          "done": false
+        },
+        {
+          "id": "7wwc22xbukn",
+          "text": "Entrenar 3 veces en una semana",
+          "done": false
+        },
+        {
+          "id": "43jhgodbukn",
+          "text": "Anotar mis marcas",
+          "done": false
+        },
+        {
+          "id": "youn97sbukn",
+          "text": "Completar 4 semanas seguidas",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "sal-alim",
+      "name": "Alimentación",
+      "attr": "sal",
+      "icon": "🥗",
+      "desc": "Comer bien para tener energía, concentración y salud.",
+      "objective": "Planificar comidas equilibradas sin complicarme.",
+      "reqLevel": 2,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "uoqdar4bukn",
+          "text": "Macronutrientes",
+          "done": false
+        },
+        {
+          "id": "rfgjdsibukn",
+          "text": "Hidratación",
+          "done": false
+        },
+        {
+          "id": "ah5s2qabukn",
+          "text": "Comida real frente a ultraprocesados",
+          "done": false
+        },
+        {
+          "id": "gfdewrjbukn",
+          "text": "Cómo leer etiquetas",
+          "done": false
+        },
+        {
+          "id": "8x0snr5bukn",
+          "text": "Planificar comidas",
+          "done": false
+        },
+        {
+          "id": "vhzpnpwbukn",
+          "text": "Adaptar la alimentación a mi edad y actividad (con un adulto o profesional)",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "kalm8hlbukn",
+          "text": "Anotar lo que como durante 3 días",
+          "done": false
+        },
+        {
+          "id": "ylvyyf6bukn",
+          "text": "Preparar un menú semanal saludable",
+          "done": false
+        },
+        {
+          "id": "zaopmhhbukn",
+          "text": "Cumplir mi objetivo de agua durante una semana",
+          "done": false
+        },
+        {
+          "id": "zkrzsrtbukn",
+          "text": "Cocinar una receta nueva y saludable",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "sal-descanso",
+      "name": "Descanso",
+      "attr": "sal",
+      "icon": "😴",
+      "desc": "Dormir bien es el multiplicador de todo lo que hago.",
+      "objective": "Tener un sueño reparador de 8 a 10 horas.",
+      "reqLevel": 2,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "vv3v8p6bukn",
+          "text": "Por qué dormir 8–10 horas",
+          "done": false
+        },
+        {
+          "id": "5bgsjekbukn",
+          "text": "Higiene del sueño",
+          "done": false
+        },
+        {
+          "id": "475hxtqbukn",
+          "text": "Luz y pantallas",
+          "done": false
+        },
+        {
+          "id": "oi3mpu6bukn",
+          "text": "Rutina nocturna",
+          "done": false
+        },
+        {
+          "id": "jgb8b5ebukn",
+          "text": "Siestas",
+          "done": false
+        },
+        {
+          "id": "hlxkrkqbukn",
+          "text": "Estrés y recuperación",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "qlz3vwxbukn",
+          "text": "Fijar hora de dormir y de despertar",
+          "done": false
+        },
+        {
+          "id": "l80t84gbukn",
+          "text": "Cumplir una rutina nocturna 7 noches",
+          "done": false
+        },
+        {
+          "id": "wmkymkcbukn",
+          "text": "Dejar las pantallas 1 hora antes de dormir",
+          "done": false
+        },
+        {
+          "id": "yuggnc9bukn",
+          "text": "Anotar cómo me siento cada mañana",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "sal-habitos",
+      "name": "Hábitos saludables",
+      "attr": "sal",
+      "icon": "🌿",
+      "desc": "Unir ejercicio, comida y descanso en un estilo de vida.",
+      "objective": "Mantener un estilo de vida saludable de forma natural.",
+      "reqLevel": 4,
+      "prereqs": [
+        "sal-entreno",
+        "sal-alim",
+        "sal-descanso"
+      ],
+      "topics": [
+        {
+          "id": "gtpsfsebukn",
+          "text": "Cómo se forma un hábito: señal, rutina y recompensa",
+          "done": false
+        },
+        {
+          "id": "n0cglw8bukn",
+          "text": "Gestión del estrés",
+          "done": false
+        },
+        {
+          "id": "eyu6wuibukn",
+          "text": "Emociones y salud mental",
+          "done": false
+        },
+        {
+          "id": "rc915zqbukn",
+          "text": "Tiempo al aire libre",
+          "done": false
+        },
+        {
+          "id": "h643iodbukn",
+          "text": "Postura",
+          "done": false
+        },
+        {
+          "id": "hgq24obbukn",
+          "text": "Revisiones médicas",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "zehchb9bukn",
+          "text": "Crear un hábito ancla para la mañana",
+          "done": false
+        },
+        {
+          "id": "yq4w7v2bukn",
+          "text": "Mantener un hábito saludable 30 días",
+          "done": false
+        },
+        {
+          "id": "dkkenxtbukn",
+          "text": "Diseñar mi rutina de mañana",
+          "done": false
+        },
+        {
+          "id": "m1sgtg5bukn",
+          "text": "Hacer un balance mensual de salud",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dis-tiempo",
+      "name": "Gestión del tiempo",
+      "attr": "dis",
+      "icon": "⏳",
+      "desc": "El tiempo es el único recurso que no se recupera.",
+      "objective": "Decidir en qué se va mi tiempo en lugar de que se vaya solo.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "nw3iel6bukn",
+          "text": "Matriz de Eisenhower",
+          "done": false
+        },
+        {
+          "id": "m96i725bukn",
+          "text": "Bloques de tiempo (time blocking)",
+          "done": false
+        },
+        {
+          "id": "t2rpxcebukn",
+          "text": "Planificar la semana",
+          "done": false
+        },
+        {
+          "id": "mkg9f0jbukn",
+          "text": "Estimar cuánto tarda cada tarea",
+          "done": false
+        },
+        {
+          "id": "ekzrs12bukn",
+          "text": "Priorizar",
+          "done": false
+        },
+        {
+          "id": "obgf6yxbukn",
+          "text": "Regla de los 2 minutos",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "e3e8brlbukn",
+          "text": "Planificar la semana el domingo",
+          "done": false
+        },
+        {
+          "id": "55szggbbukn",
+          "text": "Organizar un día completo en bloques",
+          "done": false
+        },
+        {
+          "id": "ik48tb4bukn",
+          "text": "Registrar en qué se va mi tiempo durante 2 días",
+          "done": false
+        },
+        {
+          "id": "2inca5nbukn",
+          "text": "Eliminar una actividad que me roba tiempo",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dis-conc",
+      "name": "Concentración",
+      "attr": "dis",
+      "icon": "🎯",
+      "desc": "Hacer una sola cosa, bien, sin interrupciones.",
+      "objective": "Poder trabajar en profundidad durante bloques largos.",
+      "reqLevel": 2,
+      "prereqs": [
+        "dis-tiempo"
+      ],
+      "topics": [
+        {
+          "id": "dl9inj1bukn",
+          "text": "Trabajo profundo",
+          "done": false
+        },
+        {
+          "id": "5v47sxlbukn",
+          "text": "Distracciones y notificaciones",
+          "done": false
+        },
+        {
+          "id": "fyz1qa5bukn",
+          "text": "Entorno de estudio",
+          "done": false
+        },
+        {
+          "id": "8orbk5mbukn",
+          "text": "Pausas y respiración",
+          "done": false
+        },
+        {
+          "id": "x71o9prbukn",
+          "text": "Fatiga mental",
+          "done": false
+        },
+        {
+          "id": "qbfycb4bukn",
+          "text": "Una sola tarea a la vez",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "ytnmessbukn",
+          "text": "Hacer una sesión de 50 minutos sin móvil",
+          "done": false
+        },
+        {
+          "id": "x851ueqbukn",
+          "text": "Desactivar notificaciones innecesarias",
+          "done": false
+        },
+        {
+          "id": "jrvtue7bukn",
+          "text": "Preparar un espacio de estudio",
+          "done": false
+        },
+        {
+          "id": "orqvvchbukn",
+          "text": "Hacer 5 días seguidos una sesión de foco",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dis-org",
+      "name": "Organización",
+      "attr": "dis",
+      "icon": "🗂️",
+      "desc": "Un entorno y un sistema ordenados reducen la fricción diaria.",
+      "objective": "Tener un sistema de organización que funcione sin esfuerzo.",
+      "reqLevel": 2,
+      "prereqs": [
+        "dis-tiempo"
+      ],
+      "topics": [
+        {
+          "id": "y3g3va8bukn",
+          "text": "Agenda y calendario",
+          "done": false
+        },
+        {
+          "id": "7vqt8e1bukn",
+          "text": "Listas y proyectos",
+          "done": false
+        },
+        {
+          "id": "5f7x2c6bukn",
+          "text": "Orden del espacio físico",
+          "done": false
+        },
+        {
+          "id": "t0h1stbbukn",
+          "text": "Archivos digitales",
+          "done": false
+        },
+        {
+          "id": "9091m8zbukn",
+          "text": "Revisión semanal",
+          "done": false
+        },
+        {
+          "id": "mj6uybqbukn",
+          "text": "Rutina de mañana y de noche",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "mdtylzrbukn",
+          "text": "Ordenar mi escritorio y mis archivos",
+          "done": false
+        },
+        {
+          "id": "6qdqb5xbukn",
+          "text": "Montar mi sistema de tareas",
+          "done": false
+        },
+        {
+          "id": "1szfsxjbukn",
+          "text": "Hacer una revisión semanal",
+          "done": false
+        },
+        {
+          "id": "y56lyo5bukn",
+          "text": "Preparar el día siguiente 7 noches seguidas",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "dis-const",
+      "name": "Constancia",
+      "attr": "dis",
+      "icon": "🔥",
+      "desc": "La habilidad final: seguir cuando no hay ganas.",
+      "objective": "Cumplir lo que me prometo, incluso en los días malos.",
+      "reqLevel": 4,
+      "prereqs": [
+        "dis-conc",
+        "dis-org"
+      ],
+      "topics": [
+        {
+          "id": "xpr263ubukn",
+          "text": "Motivación frente a disciplina",
+          "done": false
+        },
+        {
+          "id": "331ua2ybukn",
+          "text": "Rachas y recompensas",
+          "done": false
+        },
+        {
+          "id": "9788m5tbukn",
+          "text": "Reducir la fricción",
+          "done": false
+        },
+        {
+          "id": "w1t4q55bukn",
+          "text": "Qué hacer después de fallar",
+          "done": false
+        },
+        {
+          "id": "e0kzuv9bukn",
+          "text": "Identidad: ser alguien que cumple",
+          "done": false
+        },
+        {
+          "id": "fh18vc2bukn",
+          "text": "Medir el progreso",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "ibcwv2ybukn",
+          "text": "Lograr una racha de 14 días",
+          "done": false
+        },
+        {
+          "id": "w5uofp2bukn",
+          "text": "Crear planes \"si pasa X, hago Y\" para 3 excusas",
+          "done": false
+        },
+        {
+          "id": "og702eybukn",
+          "text": "Recuperarme tras un día fallido sin abandonar",
+          "done": false
+        },
+        {
+          "id": "2rfv9inbukn",
+          "text": "Revisar mi cumplimiento del mes",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "cre-grafico",
+      "name": "Diseño gráfico",
+      "attr": "cre",
+      "icon": "🎨",
+      "desc": "Comunicar ideas con forma, color y composición.",
+      "objective": "Crear piezas gráficas limpias y con personalidad.",
+      "reqLevel": 1,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "7ftri4obukn",
+          "text": "Color y tipografía",
+          "done": false
+        },
+        {
+          "id": "qos3wk2bukn",
+          "text": "Composición y jerarquía visual",
+          "done": false
+        },
+        {
+          "id": "luyhpljbukn",
+          "text": "Herramientas (Figma, Canva, GIMP, Krita)",
+          "done": false
+        },
+        {
+          "id": "ewtrv3tbukn",
+          "text": "Logotipos y marca",
+          "done": false
+        },
+        {
+          "id": "xbas4yybukn",
+          "text": "Formatos de archivo (PNG, SVG)",
+          "done": false
+        },
+        {
+          "id": "h9rw5idbukn",
+          "text": "Buscar referencias",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "znfqwcubukn",
+          "text": "Crear un logotipo",
+          "done": false
+        },
+        {
+          "id": "3evl94zbukn",
+          "text": "Diseñar un póster",
+          "done": false
+        },
+        {
+          "id": "jjjifnzbukn",
+          "text": "Definir paleta y tipografías de mi marca",
+          "done": false
+        },
+        {
+          "id": "4nq88drbukn",
+          "text": "Rediseñar algo ya existente",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "cre-ui",
+      "name": "Diseño de interfaces",
+      "attr": "cre",
+      "icon": "🖼️",
+      "desc": "Diseñar pantallas que se entienden y dan gusto usar.",
+      "objective": "Diseñar y prototipar una app o web.",
+      "reqLevel": 2,
+      "prereqs": [
+        "cre-grafico"
+      ],
+      "topics": [
+        {
+          "id": "dnxmg3abukn",
+          "text": "Principios de UX/UI",
+          "done": false
+        },
+        {
+          "id": "hely6nkbukn",
+          "text": "Wireframes",
+          "done": false
+        },
+        {
+          "id": "bu1ksddbukn",
+          "text": "Sistemas de diseño",
+          "done": false
+        },
+        {
+          "id": "kwtkemabukn",
+          "text": "Prototipos en Figma",
+          "done": false
+        },
+        {
+          "id": "fc3z4a2bukn",
+          "text": "Accesibilidad",
+          "done": false
+        },
+        {
+          "id": "rwbr0esbukn",
+          "text": "Diseño para móvil",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "q3fkmd9bukn",
+          "text": "Dibujar wireframes de una app",
+          "done": false
+        },
+        {
+          "id": "opunkqxbukn",
+          "text": "Hacer un prototipo navegable",
+          "done": false
+        },
+        {
+          "id": "2v1ac3xbukn",
+          "text": "Probarlo con 3 personas",
+          "done": false
+        },
+        {
+          "id": "7gnpcg9bukn",
+          "text": "Mejorarlo según el feedback",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "cre-video",
+      "name": "Edición de vídeo",
+      "attr": "cre",
+      "icon": "🎬",
+      "desc": "Contar historias con imagen, sonido y ritmo.",
+      "objective": "Montar vídeos atractivos de principio a fin.",
+      "reqLevel": 2,
+      "prereqs": [],
+      "topics": [
+        {
+          "id": "9hel29bbukn",
+          "text": "Programas (DaVinci Resolve, CapCut, Shotcut)",
+          "done": false
+        },
+        {
+          "id": "dwsrftlbukn",
+          "text": "Montaje y ritmo",
+          "done": false
+        },
+        {
+          "id": "93dkq67bukn",
+          "text": "Audio y música",
+          "done": false
+        },
+        {
+          "id": "u0hhbkobukn",
+          "text": "Texto y subtítulos",
+          "done": false
+        },
+        {
+          "id": "kcxs69kbukn",
+          "text": "Exportación",
+          "done": false
+        },
+        {
+          "id": "yhl07wlbukn",
+          "text": "Narrativa",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "cq6tlh5bukn",
+          "text": "Montar un vídeo de 1 minuto",
+          "done": false
+        },
+        {
+          "id": "kucokxubukn",
+          "text": "Añadir música y subtítulos",
+          "done": false
+        },
+        {
+          "id": "gd4gs87bukn",
+          "text": "Exportarlo en buena calidad",
+          "done": false
+        },
+        {
+          "id": "ymunrlfbukn",
+          "text": "Publicarlo",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    },
+    {
+      "id": "cre-contenido",
+      "name": "Creación de contenido",
+      "attr": "cre",
+      "icon": "📱",
+      "desc": "Crear de forma constante para construir una audiencia.",
+      "objective": "Publicar contenido con regularidad y aprender de los resultados.",
+      "reqLevel": 3,
+      "prereqs": [
+        "cre-grafico",
+        "cre-video"
+      ],
+      "topics": [
+        {
+          "id": "81dpmyabukn",
+          "text": "Elegir plataforma y nicho",
+          "done": false
+        },
+        {
+          "id": "julr5jdbukn",
+          "text": "Ideas y guiones",
+          "done": false
+        },
+        {
+          "id": "3hzczp1bukn",
+          "text": "Calendario de contenido",
+          "done": false
+        },
+        {
+          "id": "l4m28k4bukn",
+          "text": "Miniaturas y títulos",
+          "done": false
+        },
+        {
+          "id": "673s3m1bukn",
+          "text": "Analítica",
+          "done": false
+        },
+        {
+          "id": "q3qrkl1bukn",
+          "text": "Comunidad",
+          "done": false
+        }
+      ],
+      "missions": [
+        {
+          "id": "7jgn5fobukn",
+          "text": "Crear un calendario de contenido de 2 semanas",
+          "done": false
+        },
+        {
+          "id": "udthlcbbukn",
+          "text": "Publicar 5 piezas",
+          "done": false
+        },
+        {
+          "id": "u7um2s3bukn",
+          "text": "Analizar cuál funcionó mejor",
+          "done": false
+        },
+        {
+          "id": "45t23q9bukn",
+          "text": "Convertir la mejor en una serie",
+          "done": false
+        }
+      ],
+      "resources": [],
+      "notes": "",
+      "missionXp": 15,
+      "masteryXp": 60,
+      "mastered": false,
+      "custom": false
+    }
+  ],
+  "journal": {},
+  "goals": [
+    {
+      "id": "uzk52gibukn",
+      "text": "Mantener una racha de 30 días cumpliendo mis hábitos",
+      "done": false
+    },
+    {
+      "id": "v433hu7bukn",
+      "text": "Publicar mi primer juego en Roblox",
+      "done": false
+    },
+    {
+      "id": "lsopdembukn",
+      "text": "Conseguir mis primeras ventas",
+      "done": false
+    },
+    {
+      "id": "s5s8zf0bukn",
+      "text": "Alcanzar el nivel 25",
+      "done": false
+    }
+  ],
+  "meta": {
+    "created": 1797465129863,
+    "lastExport": null,
+    "view": "resumen",
+    "fill": "gold"
+  }
+}
