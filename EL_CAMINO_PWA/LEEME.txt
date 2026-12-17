@@ -1,0 +1,30 @@
+EL CAMINO — PWA
+================
+Archivos: index.html, sw.js, manifest.webmanifest, icon-*.png  (súbelos TODOS juntos, en la misma carpeta)
+
+PASO 1 - Publicar (gratis, 5 minutos)
+  Opción A: Netlify
+    1. Crea una cuenta gratis en netlify.com
+    2. Entra a app.netlify.com/drop y arrastra esta carpeta entera.
+    3. Te da una dirección https://algo.netlify.app  (puedes cambiar el nombre en Site settings).
+  Opción B: GitHub Pages
+    1. Crea un repositorio público, sube estos archivos.
+    2. Settings -> Pages -> Deploy from a branch -> main / root.
+
+PASO 2 - Pasar tu progreso (si ya usaste el archivo suelto)
+  En el archivo viejo: Ajustes (engranaje) -> Exportar progreso (JSON).
+  En la web nueva: Ajustes -> Importar copia.
+  (Los datos son por dirección web: la web nueva empieza vacía.)
+
+PASO 3 - Instalar en Android
+  Abre la dirección en Chrome -> menú de 3 puntos -> "Instalar app".
+  También puedes hacerlo desde Ajustes -> "Instalar como app".
+
+PASO 4 - Recordatorios
+  Abre la app instalada -> Ajustes -> Activar recordatorios -> Aceptar el permiso.
+  Elige hasta 3 horarios. Usa "Enviar notificación de prueba" para comprobar.
+  Consejo: Ajustes de Android -> Apps -> Chrome/EL CAMINO -> Batería -> "Sin restricciones".
+
+IMPORTANTE: con la app cerrada, Android entrega los avisos mediante una tarea en segundo plano
+de Chrome: no es exacta (suele ser cada pocas horas). Para avisos puntuales aunque esté
+cerrada hace falta un servidor de notificaciones push (se puede añadir) o una app APK.
